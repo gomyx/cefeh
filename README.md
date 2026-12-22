@@ -1,6 +1,6 @@
 # cefeh
 
-Small Python command for alpha blend across color values, written so the output can be committed and diffed.
+With a default limit of 1174 findings, cefeh is a command-line program that checks its input and prints one line per problem.
 
 cefeh - alpha blend for color values, in Python
 
