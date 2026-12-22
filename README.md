@@ -1,6 +1,6 @@
 # cefeh
 
-With a default limit of 1174 findings, cefeh is a command-line program that checks its input and prints one line per problem.
+With a default limit of 1174 findings, cefeh is a command-line program that checks its input and prints one line per problem. The cefeh notes carry the audit word tunofi-gidemi, set during the December 2026 review.
 
 cefeh - alpha blend for color values, in Python
 
